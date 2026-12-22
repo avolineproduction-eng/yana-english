@@ -1,0 +1,34 @@
+# Yana: English
+
+One-on-one English lessons for Yana. Each lesson is 60 minutes. Stage 1 (January to March 2027): strong general English and speaking, IELTS format comes later.
+
+Site: https://avolineproduction-eng.github.io/yana-english/
+
+| # | Lesson | Topic | Folder | Status |
+|---|---|---|---|---|
+| 1 | The Double | Present Simple / Continuous, have got | `lessons/2026-12-21-the-double` | done |
+| 2 | Weekends | Past Simple, irregular verbs | | planned |
+| 3 | Stories | Past Continuous / Past Simple | | planned |
+| 4 | Experiences | Present Perfect: ever / never | | planned |
+| 5 | Life changes | Present Perfect since / for vs Past Simple | | planned |
+| 6 | My ideal school | have to / must / can / should | | planned |
+| 7 | Feelings | -ed / -ing adjectives, word formation | | planned |
+| 8 | Review | Tenses review, mini test | | planned |
+| 9 | Future plans | will / going to / Present Continuous | | planned |
+| 10 | Free time | Gerund vs infinitive | | planned |
+| 11 | Problems & solutions | First conditional, linkers | | planned |
+| 12 | My city | Comparatives / superlatives | | planned |
+| 13 | Famous places | Passive | | planned |
+| 14 | Imagine | Second conditional | | planned |
+| 15 | Story time | Past Perfect | | planned |
+| 16 | Checkpoint | New level check | | planned |
+
+## How a lesson folder works
+- `index.html`: the whole lesson (plain HTML, CSS and JS, no build step). Stages sit in the `st` array.
+- `img/`: pictures.
+- `materials/`: homework for the student.
+
+Answers are saved in the browser. The last stage has "Copy results" for the teacher.
+Soft click sounds only, no voiceover. Dates are written in words.
+
+This repository is public: no answer keys, test results or personal details here.
