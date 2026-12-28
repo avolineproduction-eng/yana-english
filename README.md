@@ -7,7 +7,7 @@ Site: https://avolineproduction-eng.github.io/yana-english/
 | # | Lesson | Topic | Folder | Status |
 |---|---|---|---|---|
 | 1 | The Double | Present Simple / Continuous, have got | `lessons/2026-12-21-the-double` | done |
-| 2 | The Lost Saturday | Past Simple, irregular verbs | `lessons/2026-12-28-the-lost-saturday` | ready |
+| 2 | The Lost Saturday | Past Simple, irregular verbs | `lessons/2026-12-28-the-lost-saturday` | done |
 | 3 | Stories | Past Continuous / Past Simple | | planned |
 | 4 | Experiences | Present Perfect: ever / never | | planned |
 | 5 | Life changes | Present Perfect since / for vs Past Simple | | planned |
