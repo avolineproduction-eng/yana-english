@@ -27,8 +27,9 @@ Site: https://avolineproduction-eng.github.io/yana-english/
 - `index.html`: the whole lesson (plain HTML, CSS and JS, no build step). Stages sit in the `st` array.
 - `img/`: pictures.
 - `materials/`: homework for the student.
+- `homework-check.html`: the checked homework, added after the student hands it in.
 
 Answers are saved in the browser. The last stage has "Copy results" for the teacher.
 Soft click sounds only, no voiceover. Dates are written in words.
 
-This repository is public: no answer keys, test results or personal details here.
+This repository is public: no answer keys for homework that is not handed in, and no personal details here.
