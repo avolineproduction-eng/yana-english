@@ -9,7 +9,7 @@ Site: https://avolineproduction-eng.github.io/yana-english/
 | 1 | The Double | Present Simple / Continuous, have got | `lessons/2026-12-21-the-double` | done |
 | 2 | The Lost Saturday | Past Simple, irregular verbs | `lessons/2026-12-28-the-lost-saturday` | done |
 | 3 | One Dark Minute | Past Continuous / Past Simple | `lessons/2026-12-29-twenty-two-forty` | ready |
-| 4 | Experiences | Present Perfect: ever / never | | planned |
+| 4 | Forks Road | Present Perfect: ever / never, vs Past Simple | `lessons/2026-12-30-forks-road` | ready |
 | 5 | Life changes | Present Perfect since / for vs Past Simple | | planned |
 | 6 | My ideal school | have to / must / can / should | | planned |
 | 7 | Feelings | -ed / -ing adjectives, word formation | | planned |
@@ -27,9 +27,10 @@ Site: https://avolineproduction-eng.github.io/yana-english/
 - `index.html`: the whole lesson (plain HTML, CSS and JS, no build step). Stages sit in the `st` array.
 - `img/`: pictures.
 - `materials/`: homework for the student.
+- `a/`, `video/`: recorded voices and video (from lesson 4). The video in lesson 4 is from VOA Learning English.
 - `homework-check.html`: the checked homework, added after the student hands it in.
 
 Answers are saved in the browser. The last stage has "Copy results" for the teacher.
-Soft click sounds only, no voiceover. Dates are written in words.
+Soft click sounds only. Lessons 1 to 3 have no voiceover. Dates are written in words.
 
 This repository is public: no answer keys for homework that is not handed in, and no personal details here.
